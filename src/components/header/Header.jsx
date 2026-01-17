@@ -10,7 +10,7 @@ const Header = () => {
       <div className="container header_container">
         <h5>Hello I'm</h5>
         <h1>Rajesh Singh</h1>
-        <h5 className="text-light">Devops & Cloud Engineer</h5>
+        <h5 className="text-light">Devops Engineer</h5>
         <CTA />
         <HeaderSocial/>
         <div className="me">
